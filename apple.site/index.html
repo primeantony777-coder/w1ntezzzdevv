@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>itzw1ntezzz — Портфолио веб-разработчика</title>
+    <!-- Строго подключаем внешние стили из папки css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Навигационная панель с эффектом Glassmorphism -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">w1ntezzz.dev</a>
+            <nav>
+                <a href="#skills">Навыки</a>
+                <a href="#projects">Проекты</a>
+                <a href="#pricing">Цены</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Приветственный блок (Hero Section) -->
+    <section class="hero">
+        <div class="hero-badge">🟢 Доступен для новых заказов</div>
+        <h1>Создаю современные<br>веб-интерфейсы</h1>
+        <p>Привет! Мой dev-ник - w1ntezzz. Я сертифицированный специалист, успешно окончивший профессиональные курсы по <strong>HTML & CSS</strong>.</p>
+        <p>Я занимаюсь разработкой быстрых, адаптивных сайтов под ключ: от красивых лендингов на Tilda до сложных кастомных приложений на чистом коде. Работа производится <strong>от 1 до 5 дней</strong>, в зависимости от сложности задачи.</p>
+        <p class="hosting-notice">💡 <em>Примечание по хостингу:</em> Если вам необходим собственный индивидуальный хостинг и адрес (например, в зоне .UZ), вам потребуется приобрести его самостоятельно и предоставить мне данные для загрузки и финальной настройки самого сайта.</p>
+        <a href="#pricing" class="cta-btn">Посмотреть прайс-лист</a>
+    </section>
+
+    <!-- Секция Навыков (Skills) -->
+    <section id="skills" class="section-container">
+        <h2 class="section-title">Мой стек технологий</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>Tilda Publishing</h3>
+                <p>Разработка уникального дизайна в Zero Block, настройка сложной анимации и интеграция CRM систем.</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🚀</div>
+                <h3>HTML5 & CSS3</h3>
+                <p>Чистая, семантическая и валидная верстка. Полная адаптивность под любые экраны смартфонов и ПК.</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">⚡</div>
+                <h3>JavaScript (ES6+)</h3>
+                <p>Создание интерактивных элементов, кастомных калькуляторов, корзин покупок и работа с API.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция Портфолио (Projects) -->
+    <section id="projects" class="section-container">
+        <h2 class="section-title">Выполненные проекты</h2>
+        <div class="projects-grid" id="projects-grid">
+            <!-- Проекты добавятся автоматически через скрипт JavaScript -->
+        </div>
+    </section>
+
+    <!-- Секция Прайс-листа (Pricing) -->
+    <section id="pricing" class="section-container">
+        <h2 class="section-title">Стоимость разработки</h2>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <div class="price-icon">🎨</div>
+                <h3>Сайт на Tilda</h3>
+                <p class="price-sub">Без платной подписки (на базовом домене Tilda)</p>
+                <div class="price-value">от 500 000 <span>сум</span></div>
+                <ul class="price-features">
+                    <li>Разработка в Zero Block</li>
+                    <li>Базовая SEO-оптимизация</li>
+                    <li>Адаптация под мобильные</li>
+                    <li>Готовая удобная админка</li>
+                </ul>
+            </div>
+            <div class="price-card featured">
+                <div class="price-icon">💻</div>
+                <h3>Кастомный код</h3>
+                <p class="price-sub">Сайт на основе связки HTML / CSS / JS</p>
+                <div class="price-value">от 700 000 <span>сум</span></div>
+                <ul class="price-features">
+                    <li>Уникальная верстка и чистый код</li>
+                    <li>Сложные интерактивные скрипты</li>
+                    <li>Полная независимость от платформ</li>
+                    <li>Высокая скорость загрузки</li>
+                </ul>
+            </div>
+        </div>
+        <p class="price-note">⚠️ Итоговая стоимость рассчитывается индивидуально и назначается в зависимости от тяжести и объема работы.</p>
+    </section>
+
+    <!-- Секция Отзывов (Reviews) -->
+    <section id="reviews" class="section-container">
+        <h2 class="section-title">Отзывы клиентов</h2>
+        
+        <!-- Форма для отправки нового отзыва -->
+        <div class="review-form-box">
+            <h3>Оставить отзыв</h3>
+            <form onsubmit="addReview(event)">
+                <div class="star-rating-form-wrapper" style="margin-top: 15px; text-align: center;">
+                    <label style="font-size: 13px; color: #86868b; display: block; margin-bottom: 5px;">Ваша оценка:</label>
+                    <div class="star-rating-form">
+                        <span onclick="setRating(5)" data-value="5" class="star-item active">★</span>
+                        <span onclick="setRating(4)" data-value="4" class="star-item active">★</span>
+                        <span onclick="setRating(3)" data-value="3" class="star-item active">★</span>
+                        <span onclick="setRating(2)" data-value="2" class="star-item active">★</span>
+                        <span onclick="setRating(1)" data-value="1" class="star-item active">★</span>
+                    </div>
+                </div>
+                <div class="form-group" style="margin-top: 15px;">
+                    <input type="text" id="rev-name" placeholder="Ваше имя или никнейм" required>
+                </div>
+                <div class="form-group" style="margin-top: 15px;">
+                    <textarea id="rev-text" rows="4" placeholder="Ваш отзыв о проделанной работе..." required></textarea>
+                </div>
+                <button type="submit" class="cta-btn" style="border:none; cursor:pointer; width:100%; border-radius:12px; margin-top:15px; padding:12px;">Отправить отзыв</button>
+            </form>
+        </div>
+
+        <!-- Контейнер вывода отзывов -->
+        <div class="reviews-grid" id="reviews-container" style="margin-top: 40px;">
+            <!-- Отзывы будут генерироваться через скрипт -->
+        </div>
+    </section>
+
+    <!-- Секция Обратной связи (Contact) -->
+    <section id="contact" class="section-container">
+        <div class="contact-box">
+            <h3>У вас есть классная идея для сайта?</h3>
+            <p>Напишите мне напрямую в мессенджер. Я бесплатно проконсультирую вас, помогу составить ТЗ и сориентирую по точным срокам выполнения работы.</p>
+            <a href="https://discord.com" target="_blank" class="discord-big-btn">
+                <span>💬 Написать в Discord (itzw1ntezzz)</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <p>© 2026 w1ntezzz.dev. Все права защищены. Разработка сайтов любой сложности в Узбекистане.</p>
+    </footer>
+
+    <!-- Строго подключаем логику скриптов из папки js -->
+    <script src="js/scripts.js"></script>
+</body>
+</html>
